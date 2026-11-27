@@ -1,0 +1,128 @@
+# Build output
+/build/
+/bin/
+/obj/
+/out/
+/[Dd]ebug/
+/[Rr]elease/
+/[Rr]elWithDebInfo/
+/[Mm]inSizeRel/
+/x64/
+/x86/
+/Win32/
+/ARM64/
+
+# Dependencies and tools downloaded by setup.ps1
+/.dependencies/
+/.tools/
+
+# Optional Premake executables placed beside Setup.bat
+/premake5.exe
+/premake5.pdb
+/premake5
+/premake5.osx
+
+# Premake-generated Visual Studio files in the project root
+# Generated files under build/ are already excluded above.
+/*.sln
+/*.slnx
+/*.slnf
+/*.vcxproj
+/*.vcxproj.filters
+/*.vcproj
+
+# Visual Studio local settings and workspace state
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.ide
+*.slnx.ide
+*.vspscc
+*.vssscc
+*.pidb
+
+# IntelliSense and code browsing databases
+ipch/
+*.ipch
+*.ncb
+*.sdf
+*.opensdf
+*.opendb
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb
+*.VC.VC.opendb
+*.cachefile
+
+# MSVC and C++ compiler output
+*.obj
+*.o
+*.pch
+*.gch
+*.idb
+*.res
+*.iobj
+*.ipdb
+
+# Compiled libraries and executables
+*.exe
+*.dll
+*.lib
+*.a
+*.exp
+*.ilk
+*.pdb
+*.exe.manifest
+*.dll.manifest
+
+# MSBuild intermediate files and tracking logs
+*.tlog/
+*.lastbuildstate
+*.buildlog
+*.log
+*.recipe
+*.FileListAbsolute.txt
+*.vcxprojResolveAssemblyReference.cache
+
+# Visual Studio profiling and diagnostic output
+*.vsp
+*.vspx
+*.psess
+*.sap
+*.diagsession
+*.dmp
+*.mdmp
+
+# Optional editor caches
+# Shared .vscode settings, tasks, and launch configurations stay tracked.
+.idea/
+.vscode/ipch/
+.vscode/.browse.VC.db*
+.cache/clangd/
+.clangd/
+
+# Temporary files, editor backups, and recovery files
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+*.autosave
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Windows and macOS filesystem metadata
+Thumbs.db
+Thumbs.db:encryptable
